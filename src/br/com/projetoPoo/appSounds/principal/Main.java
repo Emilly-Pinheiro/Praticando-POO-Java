@@ -1,6 +1,8 @@
 package br.com.projetoPoo.appSounds.principal;
 
 import br.com.projetoPoo.appSounds.modelos.Musica;
+import br.com.projetoPoo.appSounds.modelos.Podcast;
+import br.com.projetoPoo.appSounds.modelos.Preferidas;
 
 public class Main {
     public static void main(String[] args) {
@@ -17,6 +19,20 @@ public class Main {
             musicaX.curte();
         }
 
+        Podcast podcastx = new Podcast();
+        podcastx.setTitulo("BolhaDev");
+        podcastx.setApresentador("Marcos Mendes");
+
+        for (int i = 0; i < 700; i++) {
+            podcastx.reproduz();
+        }
+        for (int i = 0; i < 600; i++) {
+            podcastx.curte();
+        }
+
+        Preferidas preferidas = new Preferidas();
+        preferidas.inclui(musicaX);
+        preferidas.inclui(podcastx);
         
     }
 }
